@@ -1,13 +1,13 @@
 Welcome to the Testing wiki!
 
-# Section one 
+# Section one
 this is quite cool ngl
 
-## Section two
+## 1.1
 
 lorem... yeah it does not work here lol
 
-## Section three
+## 1.2
 
 - bananas?
 - oranges?
@@ -15,6 +15,6 @@ lorem... yeah it does not work here lol
 
 > only God knows what fruit lol...
 
-### sub sub heading because why not
+### 1.21
 
 
