@@ -1,14 +1,13 @@
 Welcome to the Testing wiki!
 
-# I Am testing a how a wiki works 
-
+# Section one 
 this is quite cool ngl
 
-## Github feels magical at times
+## Section two
 
 lorem... yeah it does not work here lol
 
-## IDK sometimes I feel lucky
+## Section three
 
 - bananas?
 - oranges?
